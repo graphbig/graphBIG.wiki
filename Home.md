@@ -11,3 +11,9 @@ GraphBIG contains the following main features
 * C++ code base: pure C++ code requiring only C++0x. can be supported by most gcc versions
 * Standalone package: can be compiled without external libraries
 * Perf tools: provides tools to profile the code section of interest with hardware performance counters (libpfm code is integrated)
+
+Version: 1.2
+
+Download: git clone https://github.com/graphbig/graphBIG.git GraphBIG
+
+The detailed dataset list and download links can be found at [GraphBIG Dataset](https://github.com/graphbig/graphBIG/wiki/GraphBIG-Dataset).
