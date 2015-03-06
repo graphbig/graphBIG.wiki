@@ -11,4 +11,4 @@ As shown below, we collect four real-world data sets to represent all graph data
 |CA RoadNet|1.9M|2.8M|[Dataset](https://drive.google.com/file/d/0B5VhVnJ66FTGLU9nUXVhaTY2Nk0/view?usp=sharing "CA RoadNet")|
 |LDBC Graph|Any|Any|[Dataset](https://drive.google.com/file/d/0B5VhVnJ66FTGcW1UR0FXZG1tYk0/view?usp=sharing "LDBC Graph")|
 
-(* The full twitter graph dataset is extremely large. The raw data file is more than 50GB. We are still looking for a public server for hosting download services of huge files. For now, we suggest users try the twitter data from a third-party source.) 
+(* The full twitter graph dataset is extremely large. The raw data file is more than 50GB. We are still looking for a public server for hosting download services of huge files. For now, we suggest our users try the twitter data from the link provided above.) 
