@@ -77,3 +77,4 @@ maintains small vertex degrees and a regular topology.
 |2 | Information(/knowledge) network | Knowledge graph |
 |3 | Nature(/bio/cognitive) network | Gene network |
 |4 | Man-made technology network | Road network |
+_Table 2. Graph Data Type Summary_
