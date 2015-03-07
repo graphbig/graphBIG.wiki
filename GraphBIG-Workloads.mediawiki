@@ -5,7 +5,7 @@ workloads into four categories according to their high level usages. The details
 {| class="wikitable"
 !Category 
 ! Workload 
-! Computation Type 
+! [https://github.com/graphbig/graphBIG/wiki/Graph:-Computation-and-Data-Types Computation Type] 
 ! Use Case Example 
 |-
 |rowspan="2" |Graph traversal 
