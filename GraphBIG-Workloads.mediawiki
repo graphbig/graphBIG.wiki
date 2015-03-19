@@ -1,6 +1,6 @@
 === CPU Workloads ===
 
-GraphBIG proposes 11 workloads and 4 micro-benchmarks.
+GraphBIG proposes 12 workloads and 4 micro-benchmarks.
 The workloads are summarized in the table below. For explanation purpose, we group our selected 
 workloads into four categories according to their high level usages. The details are further explained below.
 
