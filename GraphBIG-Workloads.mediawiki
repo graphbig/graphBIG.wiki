@@ -1,3 +1,5 @@
+=== CPU Workloads ===
+
 GraphBIG proposes 11 workloads and 4 micro-benchmarks.
 The workloads are summarized in the table below. For explanation purpose, we group our selected 
 workloads into four categories according to their high level usages. The details are further explained below.
@@ -30,7 +32,7 @@ workloads into four categories according to their high level usages. The details
 | CompDyn 
 | Anomaly Detection at Multiple Scales 
 |- 
-|rowspan="4" | Graph analytics 
+|rowspan="5" | Graph analytics 
 | Shortest path (SPath) 
 | CompStruct 
 | Smart Navigation 
@@ -46,6 +48,10 @@ workloads into four categories according to their high level usages. The details
 | Triangle count (TC) 
 | CompProp 
 | Data Curation for Enterprise Data Management 
+|-
+| Gibbs Inference (GI)
+| CompProp
+| Detecting Cyber Attacks
 |-
 |rowspan="2" | Social analysis 
 | Degree centrality (DCentr) 
@@ -74,3 +80,46 @@ workloads into four categories according to their high level usages. The details
 ; Social analysis 
 :Due to its importance, social analysis is handled as a separate category in our work, although generally social analysis can be considered as a special case of generic graph analytics. We select graph centrality to represent social analysis workloads. Since closeness centrality shares significant similarity with shortest path, we include the betweenness centrality with Brandes' algorithm and degree centrality. 
 
+=== GPU Workloads ===
+
+{| class="wikitable"
+!Category 
+! Workload 
+! [https://github.com/graphbig/graphBIG/wiki/Graph:-Computation-and-Data-Types Computation Type] 
+! Use Case Example 
+|-
+|rowspan="1" |Graph traversal 
+| BFS 
+| CompStruct 
+| Recommendation for Commerce 
+|-
+|rowspan="5" | Graph analytics 
+| Graph coloring (GC)
+| CompStruct
+| Graph matching for genomic medicine
+|-
+| Shortest path (SPath) 
+| CompStruct 
+| Smart Navigation 
+|-
+| K-core decomposition (kCore) 
+| CompStruct 
+| Large Cloud Monitoring 
+|-
+| Connected component (CComp) 
+| CompStruct 
+| Social Media Monitoring 
+|-
+| Triangle count (TC) 
+| CompProp 
+| Data Curation for Enterprise Data Management 
+|-
+|rowspan="2" | Social analysis 
+| Degree centrality (DCentr) 
+| CompStruct 
+| Social Media Monitoring 
+|-
+| Betweenness centrality (BCentr) 
+| CompStruct  
+| Social Network Analysis in Enterprise 
+|}
